@@ -1,5 +1,3 @@
-[GoLand](https://www.jetbrains.com/go/download/#section=linux) is the preferred editor for the factomd codebase.
-
 Please follow these instructions to run goimports on file save:
 
 Enable gofmt:
