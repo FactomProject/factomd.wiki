@@ -17,7 +17,16 @@ Follow these steps to release a new version of `factomd`:
 * Deploy RC image on a few authority set nodes (at least 1 audit and 1 leader). Verify they follow blocks and minutes and that the leader doesn't get demoted.
 * Apply baseline load on the network (5 EPS/s) and monitor upgraded nodes are still file.
 * Deploy RC image to 100% of the authority set. Monitor elections, ask operators to report any abnormalities.
+* Voluntarily trigger an election by turning off a leader node and monitor the election.
 * Apply baseline load on the network (5 EPS/s) and monitor elections.
 * Perform a load test against the network.
 
 ## Release to mainnet
+
+* Deploy the RC image to a node on mainnet and verify basic stability.
+* Merge `develop` branch into `master`.
+* Create the release image by creating a release on GitHub with a tag of the format `vX.Y.Z`. Image will be available on Docker Hub at https://hub.docker.com/r/factominc/factomd.
+* Deploy to a few mainnet authority set nodes (at least 1 audit and 1 leader). Confirm stability.
+* Deploy to the complete authority set.
+* Update documentation (API...).
+* Update changelog at https://github.com/FactomProject/distribution.
