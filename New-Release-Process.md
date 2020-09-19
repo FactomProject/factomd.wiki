@@ -31,3 +31,4 @@ Follow these steps to release a new version of `factomd`:
 * Deploy to the complete authority set.
 * Update documentation (API...).
 * Update changelog at https://github.com/FactomProject/distribution.
+* :partying_face: 
