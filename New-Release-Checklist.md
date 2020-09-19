@@ -1,14 +1,16 @@
-# Local testing
+Follow these steps to release a new version of `factomd`: 
+
+## Local testing
 
 * Run the full test suit `./test.sh full`
 * Run factomd locally with a short blocktime `factomd -network=LOCAL -blktime=60`. Open the dashboard and confirm blocks are advancing.
 
-# Generating Release Candidate (RC) images
+## Generating Release Candidate (RC) images
 
 * Generate a new RC image by tagging a specific commit. The tag should have the format `vX.Y.Z-rc1`. Increment the RC number for every batch of fixes.
 * Images are made available on Docker Hub in this repo: https://hub.docker.com/r/factominc/factomd
 
-# Testnet testing
+## Testnet testing
 
 * Deploy RC image on a follower and verify it follows blocks and minutes.
 * Execute factom.js API test suit against that node (basic verification of API capabilities).
@@ -18,4 +20,4 @@
 * Apply baseline load on the network (5 EPS/s) and monitor elections.
 * Perform a load test against the network.
 
-# Release to mainnet
+## Release to mainnet
