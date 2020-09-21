@@ -15,7 +15,7 @@ Follow these steps to release a new version of `factomd`:
 * Deploy RC image on a follower and verify it follows blocks and minutes.
 * Execute [factom.js API test suite](https://github.com/PaulBernier/factomjs#running-tests) against that node (basic verification of API capabilities).
 * Deploy RC image on a few authority set nodes (at least 1 audit and 1 leader). Verify they follow blocks and minutes and that the leader doesn't get demoted.
-* Apply baseline load on the network (5 EPS/s) and monitor upgraded nodes are still file.
+* Apply baseline load on the network (5 EPS/s) via [ChockaBlock](https://chocka.luciap.ca) and monitor upgraded nodes are still file.
 * Deploy RC image to 100% of the authority set. Monitor elections, ask operators to report any abnormalities.
 * Voluntarily trigger an election by turning off a leader node and monitor the election.
 * Apply baseline load on the network (5 EPS/s) and monitor elections.
