@@ -26,7 +26,8 @@ Follow these steps to release a new version of `factomd`:
 * Deploy the RC image to a node on mainnet and verify basic stability.
 * Don't forget to update https://github.com/FactomProject/factomd/blob/master/VERSION.
 * Merge `develop` branch into `master`.
-* Create the release image by creating a release on GitHub with a tag of the format `vX.Y.Z`. Image will be available on Docker Hub at https://hub.docker.com/r/factominc/factomd.
+* Build the binaries for all platforms with `make all`.
+* Create a new GitHub release with version format `vX.Y.Z` and attach all the binaries generated at the previous step. The tag will also trigger the creation of a new Docker image. The image will be available on Docker Hub at https://hub.docker.com/r/factominc/factomd.
 * Deploy to a few mainnet authority set nodes (at least 1 audit and 1 leader). Confirm stability.
 * Deploy to the complete authority set.
 * Update documentation (API...).
